@@ -6,10 +6,7 @@ stays a plain library.
 
 ## Install
 
-Not on Packagist yet, so register the GitHub repository first:
-
 ```bash
-composer config repositories.vo-base vcs https://github.com/msstc4php/vo-base
 composer require msstc4php/vo-base:^1.0
 ```
 
@@ -205,9 +202,6 @@ framework bridge without a package of their own: a domain package plus the bridg
 Doctrine needs a per-domain package (the `-doctrine` bridges), because each Doctrine type is a class of its own.
 
 ### Getting started
-
-Until the packages are on Packagist, register each one you install as a VCS repository, as in "Install" above
-(`composer config repositories.<name> vcs https://github.com/msstc4php/<name>`), including the ones it requires.
 
 - **Symfony with Doctrine:** `msstc4php/vo-base-bundle`, `msstc4php/vo-base-doctrine`, the domain packages you need and
   their `-doctrine` bridges. Add the bundle to `bundles.php`; it registers every installed type (`domain_types: false`
