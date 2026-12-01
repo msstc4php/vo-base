@@ -182,7 +182,7 @@ and may not change. Releases as of 2026-12-01 (UTC):
 |---|---|---|---|
 | `msstc4php/vo-base` | 1.4.1 | PHP 8.4, `ext-bcmath` | the core: scalar, money, identity, network, geo and time value objects, the payload mapper |
 | `msstc4php/vo-base-doctrine` | 1.3.1 | vo-base ^1.2 | Doctrine ORM / MongoDB ODM types and embeddables for the core |
-| `msstc4php/vo-base-bundle` | 1.4.0 (1.x), 2.3.0 (2.x) | vo-base ^1.1 (2.x: ^1.4), Symfony 7.4 / 8 | Symfony constraints, normalizer, argument resolver; registers the Doctrine types of the core **and of every installed domain bridge** |
+| `msstc4php/vo-base-bundle` | 1.4.1 (1.x), 2.3.1 (2.x) | vo-base ^1.1 (2.x: ^1.4), Symfony 7.4 / 8 | Symfony constraints, normalizer, argument resolver; registers the Doctrine types of the core **and of every installed domain bridge** |
 | `msstc4php/vo-base-laravel` | 1.0.0 | vo-base ^1.4, Laravel 13.40+ | Eloquent cast, validation rule, request input, route parameters |
 | `msstc4php/vo-base-yii2` | 1.0.0 | vo-base ^1.4, Yii 2.0.55+ | validator, ActiveRecord behavior, model values, action parameters |
 | `msstc4php/vo-base-codeigniter4` | 1.0.0 | vo-base ^1.4, CodeIgniter 4.7.4+ | Entity/Model casts, validation rule, validated data, controller arguments |
@@ -194,8 +194,8 @@ and may not change. Releases as of 2026-12-01 (UTC):
 | `msstc4php/vo-identifiers-doctrine` | 1.1.1 | vo-identifiers ^1.0 \|\| ^2.0, vo-base-doctrine ^1.3 | Doctrine types for vo-identifiers |
 | `msstc4php/vo-documents` | 1.3.0 | vo-base ^1.4 | identity documents and personal names, ICAO 9303 Latin names |
 | `msstc4php/vo-documents-doctrine` | 1.0.1 | vo-documents ^1.0, vo-base-doctrine ^1.3 | Doctrine types for vo-documents |
-| `msstc4php/vo-finance` | 1.2.0 | vo-base ^1.4 | securities identifiers, payment card numbers, payment QR payloads |
-| `msstc4php/vo-finance-doctrine` | 1.0.1 | vo-finance ^1.0, vo-base-doctrine ^1.3 | Doctrine types for vo-finance |
+| `msstc4php/vo-finance` | 1.3.0 | vo-base ^1.4 | securities identifiers, payment card numbers, payment QR payloads, Russian account number and BIK |
+| `msstc4php/vo-finance-doctrine` | 1.1.0 | vo-finance ^1.3, vo-base-doctrine ^1.3 | Doctrine types for vo-finance |
 | `msstc4php/vo-organisations` | 0.1.0 | vo-base ^1.4 | company, tax and VAT registration numbers of 13 countries and the EU VAT area |
 | `msstc4php/vo-organisations-doctrine` | 0.1.0 | vo-organisations ^0.1, vo-base-doctrine ^1.3 | Doctrine types for vo-organisations |
 
