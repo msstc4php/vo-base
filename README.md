@@ -176,7 +176,7 @@ documents and personal names). Their value objects go through the framework brid
 ## The package family
 
 Every package follows semantic versioning; its README has a "Backward compatibility" section saying what a minor may
-and may not change. Releases as of 2026-12-01 (UTC):
+and may not change. Releases as of 2026-12-04 (UTC):
 
 | Package | Release | Requires | Gives you |
 |---|---|---|---|
@@ -196,7 +196,7 @@ and may not change. Releases as of 2026-12-01 (UTC):
 | `msstc4php/vo-documents-doctrine` | 1.0.1 | vo-documents ^1.0, vo-base-doctrine ^1.3 | Doctrine types for vo-documents |
 | `msstc4php/vo-finance` | 1.3.0 | vo-base ^1.4 | securities identifiers, payment card numbers, payment QR payloads, Russian account number and BIK |
 | `msstc4php/vo-finance-doctrine` | 1.1.0 | vo-finance ^1.3, vo-base-doctrine ^1.3 | Doctrine types for vo-finance |
-| `msstc4php/vo-organisations` | 0.1.0 | vo-base ^1.4 | company, tax and VAT registration numbers of 13 countries and the EU VAT area |
+| `msstc4php/vo-organisations` | 0.2.0 | vo-base ^1.4 | company, tax and VAT registration numbers of 13 countries and the EU VAT area |
 | `msstc4php/vo-organisations-doctrine` | 0.1.0 | vo-organisations ^0.1, vo-base-doctrine ^1.3 | Doctrine types for vo-organisations |
 
 Every bridge converts through the core's `Payload\ValueObjectMapper`, so the domain value objects work in every
